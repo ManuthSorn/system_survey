@@ -1,0 +1,41 @@
+{
+  "name": "system-survey-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@tiptap/extension-color": "^3.35.3",
+    "@tiptap/extension-font-family": "^3.35.3",
+    "@tiptap/extension-highlight": "^3.35.3",
+    "@tiptap/extension-image": "^3.35.3",
+    "@tiptap/extension-link": "^3.35.3",
+    "@tiptap/extension-placeholder": "^3.35.3",
+    "@tiptap/extension-subscript": "^3.35.3",
+    "@tiptap/extension-superscript": "^3.35.3",
+    "@tiptap/extension-text-align": "^3.35.3",
+    "@tiptap/extension-text-style": "^3.35.3",
+    "@tiptap/extension-underline": "^3.35.3",
+    "@tiptap/pm": "^3.35.3",
+    "@tiptap/react": "^3.35.3",
+    "@tiptap/starter-kit": "^3.35.3",
+    "dompurify": "^3.5.2",
+    "lucide-react": "^0.475.0",
+    "next": "^14.2.25",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.2"
+  }
+}

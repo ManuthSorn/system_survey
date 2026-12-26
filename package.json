@@ -1,0 +1,15 @@
+{
+  "name": "system-survey",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node noted.js",
+    "start:prod": "node noted.js --prod",
+    "seed": "npm run --prefix backend seed",
+    "test": "npm run --prefix backend test",
+    "build:backend": "npm run --prefix backend build",
+    "build:frontend": "npm run --prefix frontend build",
+    "dev:backend": "npm run --prefix backend dev",
+    "dev:frontend": "npm run --prefix frontend dev"
+  }
+}
